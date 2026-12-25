@@ -1,0 +1,14 @@
+{
+	"node": "@localaiscore/n8n-nodes-localaiscore.localAiScore",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Analytics"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/localaiscore/n8n-nodes-localaiscore#credentials" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/localaiscore/n8n-nodes-localaiscore#readme" }
+		]
+	}
+}
