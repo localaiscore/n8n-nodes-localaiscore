@@ -6,6 +6,8 @@ Built and maintained by the company behind Local AI Score. The access is read-on
 
 ## Installation
 
+The package is not on npm yet. This note goes away with the first release.
+
 Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) for community nodes and enter `@localaiscore/n8n-nodes-localaiscore`.
 
 ## Operations
