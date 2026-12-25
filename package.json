@@ -1,14 +1,32 @@
 {
 	"name": "@localaiscore/n8n-nodes-localaiscore",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for Local AI Score: how often ChatGPT, Claude and Perplexity name a local business",
 	"license": "MIT",
 	"homepage": "https://localaiscore.com/",
-	"keywords": ["n8n-community-node-package", "ai-visibility", "local-seo", "geo", "chatgpt", "perplexity"],
-	"author": { "name": "Looks Einkaufs & Verwaltungs GmbH", "email": "hello@localaiscore.com", "url": "https://localaiscore.com/" },
-	"repository": { "type": "git", "url": "git+https://github.com/localaiscore/n8n-nodes-localaiscore.git" },
-	"bugs": { "url": "https://github.com/localaiscore/n8n-nodes-localaiscore/issues" },
-	"publishConfig": { "access": "public" },
+	"keywords": [
+		"n8n-community-node-package",
+		"ai-visibility",
+		"local-seo",
+		"geo",
+		"chatgpt",
+		"perplexity"
+	],
+	"author": {
+		"name": "Looks Einkaufs & Verwaltungs GmbH",
+		"email": "hello@localaiscore.com",
+		"url": "https://localaiscore.com/"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/localaiscore/n8n-nodes-localaiscore.git"
+	},
+	"bugs": {
+		"url": "https://github.com/localaiscore/n8n-nodes-localaiscore/issues"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
 	"scripts": {
 		"build": "n8n-node build",
 		"dev": "n8n-node dev",
@@ -17,12 +35,19 @@
 		"release": "n8n-node release",
 		"prepublishOnly": "n8n-node prerelease"
 	},
-	"files": ["dist"],
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
+	],
 	"n8n": {
 		"n8nNodesApiVersion": 1,
 		"strict": true,
-		"credentials": ["dist/credentials/LocalAiScoreApi.credentials.js"],
-		"nodes": ["dist/nodes/LocalAiScore/LocalAiScore.node.js"]
+		"credentials": [
+			"dist/credentials/LocalAiScoreApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/LocalAiScore/LocalAiScore.node.js"
+		]
 	},
 	"devDependencies": {
 		"@n8n/node-cli": "^1.7.4",
@@ -31,5 +56,7 @@
 		"release-it": "^21.1.0",
 		"typescript": "5.9.2"
 	},
-	"peerDependencies": { "n8n-workflow": "*" }
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
 }
